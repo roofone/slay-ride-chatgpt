@@ -12,17 +12,18 @@ Slay Ride is a first-person shooter that runs in a web browser, on a computer or
 in plain English. An AI agent wrote the code, built a computer player to test it, reviewed the result
 and proposed what to fix. I decided what was worth doing.
 
-A game is a good place to study that way of working. Anyone can see whether a change is any good, a
-mistake costs nothing, and "make it more fun" is as vague as most real requests.
+I built Slay Ride with my son as a learning exercise. A game is a good place to study that way of working.
+Anyone can see whether a change is any good, a mistake costs nothing, and "make it more fun" is as vague
+as most real requests.
 
 ![The toy factory: a giant leering Santa face with glowing eyes, its fanged mouth around a striped door, with elves and a present that has teeth](site/case-study/images/factory.jpg)
 
 *I asked for a "grimmer" factory with ironic Christmas decorations. The exit is through his mouth. This scene
 was posed for the picture.*
 
-It is a personal project. I'm Jamison Roof, and I built Slay Ride with my son as a learning exercise.
-I lead technology transformation programs, and I build things like this to learn first-hand what changes
-when AI does the work: what to hand over, what to keep, and what counts as proof.
+It is a personal project. I'm Jamison Roof. I lead technology transformation programs, and I build things
+like this to learn first-hand what changes when AI does the work: what to hand over, what to keep, and
+what counts as proof.
 
 [A small transformation](#a-small-transformation) · [How the work was split](#how-the-work-was-split) ·
 [What the tests showed](#what-the-tests-showed) · [Where it fails](#where-it-fails) ·
