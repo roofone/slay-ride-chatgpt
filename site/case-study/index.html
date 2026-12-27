@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slay Ride | Jamison Roof</title>
+  <meta name="description" content="What Slay Ride taught me about handing work to AI, measuring the outcome, and knowing when a human should make the call.">
+  <meta property="og:title" content="Slay Ride | Jamison Roof">
+  <meta property="og:description" content="An AI-assisted game prototype and a proposed executive workshop on what it takes to trust the result.">
+  <meta property="og:image" content="https://slay-ride-chatgpt.roofone.workers.dev/case-study/images/factory.jpg">
+  <link rel="stylesheet" href="/case-study/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="byline">Jamison Roof</p>
+      <h1>Slay Ride</h1>
+      <p class="deck">Santa has gone evil. AI wrote the code, built a computer player and told me what was wrong with the game.</p>
+      <p>I directed the work in plain English. I set the goal, chose which changes to make and decided what counted as proof. Then I worked with Codex to bring the prototype into ChatGPT.</p>
+      <a class="play" href="/">Play Slay Ride</a>
+      <p class="note">Choose <strong>Watch the computer play</strong> on the title screen for a hands-free demo.</p>
+    </header>
+
+    <figure>
+      <img src="/case-study/images/factory.jpg" width="1280" height="720" alt="The toy factory, with a giant Santa face over a striped doorway, flanked by elves and toothed presents.">
+      <figcaption>The toy factory. I asked for a grimmer room with ironic Christmas decorations.</figcaption>
+    </figure>
+
+    <section aria-labelledby="work">
+      <h2 id="work">How we split the work</h2>
+      <p>The goal was a game people would want to finish and find difficult enough to enjoy. Claude Code wrote the game and the computer player, ran simulated rounds, and flagged weak spots. I chose priorities, reviewed the evidence, and approved changes.</p>
+      <p>One critique caught a problem the agent had introduced. Rocket jumping let players reach a roof enemies couldn’t hit. We tried adding enemies that could attack from a distance, then reran the simulation to see what changed.</p>
+    </section>
+
+    <section aria-labelledby="evidence">
+      <h2 id="evidence">What the tests showed</h2>
+      <table>
+        <thead><tr><th scope="col">Version</th><th scope="col">Hard runs with a death</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Rockets and faster movement</th><td>1 of 20</td></tr>
+          <tr><th scope="row">Faster elves with ranged attacks</th><td>About half in a smaller run</td></tr>
+          <tr><th scope="row">Melee, traps and exploding scenery</th><td>3 of 20</td></tr>
+        </tbody>
+      </table>
+      <p>The computer player eventually won all 60 runs in the final round, 20 at each difficulty. The game got harder in the middle round, then easier again. The next step is a structured playtest with people. The simulation measures completion and difficulty for the bot. Enjoyment still needs to be tested with players.</p>
+    </section>
+
+    <figure>
+      <img src="/case-study/images/computer-playing.jpg" width="1280" height="720" loading="lazy" alt="The computer player taking a turn in the snowy cabin level.">
+      <figcaption>The computer player uses the game’s controls and physics. Press B to switch between it and a person.</figcaption>
+    </figure>
+
+    <section aria-labelledby="workshop">
+      <h2 id="workshop">An executive workshop</h2>
+      <p>A proposed exercise for a leadership team. It has yet to be run with a customer.</p>
+      <ol>
+        <li>Watch one run and agree on an outcome worth improving.</li>
+        <li>Record a baseline and decide what evidence would justify changing one thing.</li>
+        <li>Have the agent implement the change, repeat the test, and decide together whether to keep it.</li>
+        <li>Transfer that approach to a real workflow. Identify the outcome, the team that owns it, and the decision a person keeps.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="chatgpt">
+      <h2 id="chatgpt">How it runs in ChatGPT</h2>
+      <p>The ChatGPT plugin uses one read-only MCP tool to open the game. Graphics, sound and the computer player run in the browser. Preferences and scores are stored locally when browser storage is available. The app has no sign-in, analytics code, or server-side player database. Cloudflare serves the site and processes web requests.</p>
+      <p>The direct web demo works without a ChatGPT install.</p>
+      <a class="play" href="/">Try the demo</a>
+    </section>
+
+    <footer>Slay Ride is a personal project by Jamison Roof.</footer>
+  </main>
+</body>
+</html>
