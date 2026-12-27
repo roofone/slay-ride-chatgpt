@@ -1,5 +1,9 @@
 # Slay Ride for ChatGPT
 
+![JavaScript](https://img.shields.io/badge/JavaScript-Three.js-blue)
+![ChatGPT MCP](https://img.shields.io/badge/ChatGPT-MCP-412991)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f38020)
+
 [Play in your browser](https://slay-ride-chatgpt.roofone.workers.dev/) · [Read the public case study](https://slay-ride-chatgpt.roofone.workers.dev/case-study/)
 
 **Santa has gone evil. AI wrote the code, played the game and told me what was wrong with it.**
@@ -16,9 +20,9 @@ mistake costs nothing, and "make it more fun" is as vague as most real requests.
 *I asked for a "grimmer" factory with ironic Christmas decorations. The exit is through his mouth. This scene
 was posed for the picture.*
 
-It is a personal project. I'm Jamison Roof. I lead technology transformation programs, and I build things
-like this to learn first-hand what changes when AI does the work: what to hand over, what to keep, and
-what counts as proof.
+It is a personal project. I'm Jamison Roof, and I built Slay Ride with my son as a learning exercise.
+I lead technology transformation programs, and I build things like this to learn first-hand what changes
+when AI does the work: what to hand over, what to keep, and what counts as proof.
 
 [A small transformation](#a-small-transformation) · [How the work was split](#how-the-work-was-split) ·
 [What the tests showed](#what-the-tests-showed) · [Where it fails](#where-it-fails) ·
