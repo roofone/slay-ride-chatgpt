@@ -146,4 +146,6 @@ Use Node.js 22 or later and run `npm ci`. For local development, `npm start` ser
 
 Build the desired revision in a separate checkout of the original game and replace `game.html` with its generated `slay-ride.html`. Preserve the Three.js license notice and update the upstream revision above. Change the widget URI in `slay-ride.mjs` when shipping a change that requires clients to fetch a new widget.
 
-Three.js is distributed under the license in [THREE-LICENSE.txt](THREE-LICENSE.txt).
+## License
+
+Slay Ride is licensed under [Apache License 2.0](LICENSE). The bundled Three.js library is distributed under the [MIT License](THREE-LICENSE.txt). See [NOTICE](NOTICE) and [third-party notices](THIRD-PARTY-NOTICES.txt).
