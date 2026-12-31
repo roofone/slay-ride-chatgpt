@@ -6,11 +6,11 @@
 
 [Play in your browser](https://slay-ride-chatgpt.roofone.workers.dev/) · [Read the public case study](https://slay-ride-chatgpt.roofone.workers.dev/case-study/)
 
-**Santa has gone evil. AI wrote the code, played the game and told me what was wrong with it.**
+**Santa has gone evil. I built a game with AI and used a computer player to test what worked.**
 
-Slay Ride is a first-person shooter that runs in a web browser, on a computer or a phone. I directed it
-in plain English. An AI agent wrote the code, built a computer player to test it, reviewed the result
-and proposed what to fix. I decided what was worth doing.
+Slay Ride is a first-person shooter that runs in a web browser, on a computer or a phone. I set the direction in
+plain English and used AI to implement the game, build a computer player and review the results. I chose
+what to fix and what evidence would justify the change.
 
 I built Slay Ride with my son as a learning exercise. A game is a good place to study that way of working.
 Anyone can see whether a change is any good, a mistake costs nothing, and "make it more fun" is as vague
@@ -127,7 +127,9 @@ with a customer.
 
 ## How it runs in ChatGPT
 
-Claude Code wrote the original game. Codex wrapped that browser build as a fullscreen ChatGPT widget and deployed it on Cloudflare Workers. The original game bundle comes from the Slay Ride repository at commit `1a22048`.
+I built the original game with AI assistance. This edition packages the browser build as a fullscreen
+ChatGPT widget and serves it on Cloudflare Workers. The game bundle comes from the original Slay Ride
+repository at commit `1a22048`.
 
 ## Play and install
 
