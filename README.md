@@ -125,11 +125,11 @@ with a customer.
 
 ![Evil Santa above the mansion beneath the northern lights](site/case-study/images/boss.jpg)
 
-## How it runs in ChatGPT
+## How it runs
 
-I built the original game with AI assistance. This edition packages the browser build as a fullscreen
-ChatGPT widget and serves it on Cloudflare Workers. The game bundle comes from the original Slay Ride
-repository at commit `1a22048`.
+Cloudflare Workers serves the browser game and supplies the same game as a fullscreen ChatGPT
+widget. Graphics, gameplay and the computer player all run in the browser. Preferences and scores
+stay in local browser storage when available.
 
 ## Play and install
 
@@ -141,9 +141,7 @@ To open the game inside ChatGPT:
 2. Set the name to **Slay Ride** and use the server URL `https://slay-ride-chatgpt.roofone.workers.dev/mcp` with authentication set to **None**.
 3. Create and install the plugin. In a new chat, select **@Slay Ride** and ask **“Open Slay Ride.”**
 
-The fullscreen widget uses one read-only MCP launch tool. Preferences and scores stay in local browser storage when available. The app uses no analytics code or server-side player database.
-
-See the [ChatGPT connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) for workspace permissions and testing. The game and MCP endpoint are hosted on Cloudflare Workers. Gameplay runs in the browser and is available while the developer's computer is offline.
+The fullscreen widget uses one read-only MCP launch tool. See the [ChatGPT connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) for workspace permissions and testing.
 
 ## Develop and deploy
 
@@ -151,7 +149,8 @@ Use Node.js 22 or later and run `npm ci`. For local development, `npm start` ser
 
 ## Update the game
 
-Build the desired revision in a separate checkout of the original game and replace `game.html` with its generated `slay-ride.html`. Preserve the Three.js license notice and update the upstream revision above. Change the widget URI in `slay-ride.mjs` when shipping a change that requires clients to fetch a new widget.
+Replace `game.html` with a self-contained Slay Ride build and preserve the Three.js license notice.
+Change the widget URI in `slay-ride.mjs` when clients need to fetch a new widget.
 
 ## License
 
