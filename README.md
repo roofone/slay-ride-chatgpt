@@ -1,4 +1,4 @@
-# Slay Ride for ChatGPT
+# Slay Ride Web
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Three.js-blue)
 ![ChatGPT MCP](https://img.shields.io/badge/ChatGPT-MCP-412991)
